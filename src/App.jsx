@@ -14,6 +14,7 @@ import Home from "./Home";
 import Users from "./Users";
 import Profile from "./Profile";
 import Chat from "./Chat";
+import Friends from "./Friends";
 
 export default function App() {
   // undefined — грузимся, null — не залогинен, object — есть сессия
@@ -52,6 +53,7 @@ export default function App() {
                   path="/profile"
                   element={<Profile session={session} />}
                 />
+                <Route path="/friends" element={<Friends></Friends>} />
                 <Route path="/chat/:friend" element={<Chat />} />
                 <Route path="*" element={<Navigate to="/home" replace />} />
               </Route>

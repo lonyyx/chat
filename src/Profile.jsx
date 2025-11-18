@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "./supabase";
 import "./Profile.css";
+import { Link } from "react-router-dom";
 
 export default function Profile({ session }) {
   const [isEditing, setIsEditing] = useState(false);
@@ -330,6 +331,7 @@ export default function Profile({ session }) {
                 <button onClick={handleClick} className="btn-ghost">
                   Выход
                 </button>
+                <Link to="/friends">Друзья</Link>
               </div>
             </div>
           </div>
